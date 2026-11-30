@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox spacing="10" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.tanamanjavafx.DashboardController">
+    <padding><Insets top="15" right="15" bottom="15" left="15"/></padding>
+    <Label text="🌿 DASHBOARD TANAMAN" style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+    <HBox spacing="10">
+        <TextField fx:id="fieldNama" promptText="Nama Tanaman"/>
+        <TextField fx:id="fieldJenis" promptText="Jenis"/>
+        <TextField fx:id="fieldUmur" promptText="Umur (hari)"/>
+        <TextField fx:id="fieldKondisi" promptText="Kondisi"/>
+        <Button text="Tambah" onAction="#handleTambah"/>
+        <Button text="Hapus" onAction="#handleHapus"/>
+    </HBox>
+    <TableView fx:id="tabelTanaman" prefHeight="250">
+        <columns>
+            <TableColumn fx:id="kolomNama" text="Nama" prefWidth="150"/>
+            <TableColumn fx:id="kolomJenis" text="Jenis" prefWidth="120"/>
+            <TableColumn fx:id="kolomUmur" text="Umur" prefWidth="80"/>
+            <TableColumn fx:id="kolomKondisi" text="Kondisi" prefWidth="120"/>
+        </columns>
+    </TableView>
+    <Label fx:id="labelInfo" text="Data tanaman akan muncul di sini"/>
+    <Button text="Logout" onAction="#handleLogout"/>
+</VBox>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox spacing="15" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.tanamanjavafx.LoginController" alignment="CENTER">
+    <padding><Insets top="20" right="30" bottom="20" left="30"/></padding>
+    <Label text="🌱 TANAMAN JAVA FX" style="-fx-font-size: 22px; -fx-font-weight: bold;"/>
+    <Label text="Halaman Login Petugas Kebun"/>
+    <GridPane hgap="10" vgap="10">
+        <Label text="Username:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <TextField fx:id="fieldUser" promptText="Masukkan username" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+        <Label text="Password:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <PasswordField fx:id="fieldPass" promptText="Masukkan password" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+    </GridPane>
+    <HBox spacing="10" alignment="CENTER">
+        <Button fx:id="tombolMasuk" text="Masuk" onAction="#handleMasuk"/>
+        <Button text="Keluar" onAction="#handleKeluar"/>
+    </HBox>
+    <Label fx:id="labelStatus" text="Username: admin | Password: 123" />
+</VBox>
